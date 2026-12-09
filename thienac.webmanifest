@@ -1,0 +1,21 @@
+{
+  "name": "Công Quá Cách",
+  "short_name": "Công Quá",
+  "description": "Sổ tu thân theo Liễu Phàm Tứ Huấn: tích thiện, cải quá, tu tâm, khiêm đức.",
+  "lang": "vi",
+  "dir": "ltr",
+  "id": "./thienac.html",
+  "start_url": "./thienac.html",
+  "scope": "./thienac.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F1E6",
+  "theme_color": "#F7F1E6",
+  "categories": ["lifestyle", "health"],
+  "icons": [
+    { "src": "thienac-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "thienac-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "thienac-icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "thienac-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}
